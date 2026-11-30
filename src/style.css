@@ -1,0 +1,16 @@
+:root {
+  --page: #9bbcff;
+  --head: #2e2e2e;
+  --panel: #eef4ff;
+  --mine: #c4b5f7;
+  --theirs: #d3dffc;
+  --ink: #1d1d24;
+  --time: #5b6275;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-family: "Segoe UI", system-ui, Arial, sans-serif;
+}
